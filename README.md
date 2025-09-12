@@ -71,6 +71,10 @@ This project is licensed under the MIT License.
 
 
 ### Citation
+
+If you find this work useful in your research, please consider citing our paper:
+
+```bibtex
 @misc{kang2025quantumentanglementsuperconfoundingbells,
       title={Quantum Entanglement as Super-Confounding: From Bell's Theorem to Robust Machine Learning},
       author={Pilsung Kang},
@@ -80,3 +84,4 @@ This project is licensed under the MIT License.
       primaryClass={quant-ph},
       url={https://arxiv.org/abs/2508.19327},
 }
+```
