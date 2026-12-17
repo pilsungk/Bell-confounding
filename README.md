@@ -2,6 +2,8 @@
 
 This repository contains the official source code and data for the paper, "Quantum Entanglement as Super-Confounding: From Bell's Theorem to Robust Machine Learning" ([paper at arxiv](https://arxiv.org/abs/2508.19327)).
 
+> **Note on Experiment 5 (December 2026).** The robustness gain reported for Experiment 5 in arXiv:2508.19327v1 (11.3 percentage points) does not support the claim made for it. The gain is an artifact of the experimental design: in the training data the two features are identical, and the same result is obtained from a classical data generator without any quantum circuit. The feature used by the "causal" classifier is fixed in the code and is not selected by the intervention analysis. Experiment 5 will be removed in the next version of the paper. The code and data are kept here unchanged for the record.
+
 ## Abstract
 
 Bell's theorem reveals a profound conflict between quantum mechanics and local realism, a conflict we reinterpret through the modern lens of causal inference. We propose and computationally validate a framework where quantum entanglement acts as a "super-confounding" resource, generating correlations that violate the classical causal bounds set by Bell's inequalities. This work makes three key contributions: First, we establish a physical hierarchy of confounding (Quantum > Classical) and introduce Confounding Strength (CS) to quantify this effect. Second, we provide a circuit-based implementation of the quantum DO-calculus to distinguish causality from spurious correlation. Finally, we apply this calculus to a quantum machine learning problem, where causal feature selection yields a statistically significant 11.3% average absolute improvement in model robustness. Our framework bridges quantum foundations and causal AI, offering a new, practical perspective on quantum correlations.
@@ -23,7 +25,7 @@ Bell's theorem reveals a profound conflict between quantum mechanics and local r
 | **Experiment 2** | `ex1new_confounding_hierarchy.py` | Demonstrates the confounding hierarchy (Fig. 2). |
 | **Experiment 3** | `ex2new_confounding_quantification.py`| Quantifies the link between entanglement and CS (Fig. 3). |
 | **Experiment 4** | `ex3new_quantum_do_calculus.py` | Implements the quantum $\mathcal{DO}$-calculus (Fig. 4). |
-| **Experiment 5** | `ex7_multi_seed.py` | Demonstrates causal feature selection in QML (Fig. 5). |
+| **Experiment 5** | `ex7_multi_seed.py` | Demonstrates causal feature selection in QML (Fig. 5). See the note on Experiment 5 above. |
 | **Hardware Exp.** | `ex1a_no_confounding_ionq.py` | "No Confounding" scenario run on IonQ hardware. |
 | **Hardware Exp.** | `ex1b_quantum_confounding_ionq.py` | "Quantum Confounding" scenario run on IonQ hardware. |
 
