@@ -1,0 +1,1145 @@
+{
+  "schema": "chsh_ibm_run_manifest_v2",
+  "status": "COMPLETED",
+  "created": {
+    "utc": "2026-12-06T11:40:41+00:00",
+    "kst": "2026-12-06T20:40:41+09:00"
+  },
+  "run_uid": "d6e4da1e6240",
+  "mode": "fake",
+  "role": "primary",
+  "kind": null,
+  "session_index": 0,
+  "plan": {
+    "rounds": 10,
+    "shots": 2000,
+    "pos_control": true
+  },
+  "deviation_from_plan": {
+    "rounds": {
+      "plan": 15,
+      "used": 10
+    }
+  },
+  "reference": {
+    "runs": [],
+    "checks": [
+      "pair [14, 15]: rank 0 of the greedy disjoint list"
+    ]
+  },
+  "rerun_of": null,
+  "seed": 20261128,
+  "angles": {
+    "a": 0.0,
+    "a_prime": 0.7853981633974483,
+    "b": 0.39269908169872414,
+    "b_prime": -0.39269908169872414
+  },
+  "settings": [
+    "ab",
+    "ab_prime",
+    "a_prime_b",
+    "a_prime_b_prime"
+  ],
+  "s_definition": "E(ab) + E(ab_prime) + E(a_prime_b) - E(a_prime_b_prime)",
+  "pos_control_theta": 0.2,
+  "qubit_roles": {
+    "A": "logical qubit 0, register ca",
+    "B": "logical qubit 1, register cb"
+  },
+  "circuits": {
+    "labels": [
+      "phi_plus__ab",
+      "phi_plus__ab_prime",
+      "phi_plus__a_prime_b",
+      "phi_plus__a_prime_b_prime",
+      "prod_00__ab",
+      "prod_00__ab_prime",
+      "prod_00__a_prime_b",
+      "prod_00__a_prime_b_prime",
+      "prod_11__ab",
+      "prod_11__ab_prime",
+      "prod_11__a_prime_b",
+      "prod_11__a_prime_b_prime",
+      "prod_0plus__ab",
+      "prod_0plus__ab_prime",
+      "prod_0plus__a_prime_b",
+      "prod_0plus__a_prime_b_prime",
+      "pos_control__ab",
+      "pos_control__ab_prime",
+      "pos_control__a_prime_b",
+      "pos_control__a_prime_b_prime",
+      "cal_00",
+      "cal_01",
+      "cal_10",
+      "cal_11"
+    ],
+    "logical_qpy": "circuits_logical.qpy",
+    "logical_qpy_sha256": "ada2ac156477c15a561f5298fde06b1ee9981ac3a3da9fe47f4b5aa236a8e8f1",
+    "isa_qpy": "circuits_isa.qpy",
+    "isa_qpy_sha256": "8a0fd1e8aec00b50bfd0dfcc67406245b9374b7fd0787bca074064fb4340b3dc",
+    "isa_report": [
+      {
+        "label": "phi_plus__ab",
+        "ops": {
+          "rz": 8,
+          "sx": 5,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__ab_prime",
+        "ops": {
+          "rz": 8,
+          "sx": 5,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__a_prime_b",
+        "ops": {
+          "rz": 10,
+          "sx": 6,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__a_prime_b_prime",
+        "ops": {
+          "rz": 10,
+          "sx": 6,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "prod_00__ab",
+        "ops": {
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__ab_prime",
+        "ops": {
+          "rz": 2,
+          "sx": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__a_prime_b_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_11__ab",
+        "ops": {
+          "x": 2,
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__ab_prime",
+        "ops": {
+          "x": 2,
+          "rz": 2,
+          "sx": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__a_prime_b_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_0plus__ab",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__ab_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__a_prime_b",
+        "ops": {
+          "rz": 6,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__a_prime_b_prime",
+        "ops": {
+          "rz": 6,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "pos_control__ab",
+        "ops": {
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "pos_control__ab_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 9
+      },
+      {
+        "label": "pos_control__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "pos_control__a_prime_b_prime",
+        "ops": {
+          "rz": 6,
+          "sx": 5,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 9
+      },
+      {
+        "label": "cal_00",
+        "ops": {
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 1
+      },
+      {
+        "label": "cal_01",
+        "ops": {
+          "measure": 2,
+          "x": 1,
+          "barrier": 1
+        },
+        "depth": 2
+      },
+      {
+        "label": "cal_10",
+        "ops": {
+          "measure": 2,
+          "x": 1,
+          "barrier": 1
+        },
+        "depth": 2
+      },
+      {
+        "label": "cal_11",
+        "ops": {
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 2
+      }
+    ]
+  },
+  "estimate": {
+    "formula": "2 + 0.00035 * circuits * shots seconds per job",
+    "executions_per_round": 48000,
+    "seconds_per_round": 18.8,
+    "seconds_total": 188.0
+  },
+  "versions": {
+    "python": "3.12.3",
+    "qiskit": "2.6.1",
+    "qiskit-ibm-runtime": "0.52.1",
+    "qiskit-aer": "0.18.2",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "scripts": {
+    "files": {
+      "chsh_ibm_run.py": "a0ac6090393fb724b30dbfc842df1caca3f265a214bb5bce6352f1e0bbdd76c7",
+      "chsh_ibm_analyze.py": "e17e3a8fc0070e4bce7d2423424843bed7d4f00bb51761cea9a14a26f9fc32aa",
+      "selectivity_gate.py": "eabab37e64412d2f4c000cc9a11e877187d537fa96b6b7c38f65bb6badb02516"
+    },
+    "git_commit": "fcc4ddf4dfd71d91b9051a0c0a40cd5e890e4645",
+    "git_dirty_scripts": false,
+    "digest": "4dcde6702343ef54f5ef6db234956a96d2b3d5f7673bf1a4977043f7ce3e20ea"
+  },
+  "plan_record": {
+    "records": [
+      {
+        "file": "2026-11-28_1548_bell_confounding_ibm_run_plan.md",
+        "sha256": "5b17df5c698978cdbb6bd363af53f3dedb57acf423e4967005073d9edee4a00b",
+        "verified": true
+      },
+      {
+        "file": "2026-11-29_2328_bell_confounding_ibm_run_plan_addendum_A1.md",
+        "sha256": "e0eda42517b3f6d96bb08797764c402d483e84732d523fc0a4fa46ecaa6267ee",
+        "verified": true
+      },
+      {
+        "file": "2026-12-06_2022_bell_confounding_ibm_run_plan_addendum_A2.md",
+        "sha256": "cf5a28d01a0b89f5c87d5008fb4d341a981fb889e45b1c5899736a2cb6278f11",
+        "verified": true
+      }
+    ],
+    "digest": "ca70c270450534a8c536669a667b5780c316a4cadc8ae99896ace02702b832c0"
+  },
+  "args": {
+    "backend": "FakeBoston",
+    "rounds": 10,
+    "shots": null,
+    "pair": null,
+    "pair_rank": 0,
+    "seed": 20261128,
+    "max_pending": 3,
+    "allow_unfrozen": false
+  },
+  "private_file": "manifest_private.json",
+  "rounds": [
+    {
+      "round": 0,
+      "order": [
+        16,
+        21,
+        17,
+        3,
+        22,
+        10,
+        5,
+        0,
+        19,
+        15,
+        9,
+        8,
+        13,
+        11,
+        7,
+        1,
+        23,
+        20,
+        12,
+        18,
+        14,
+        6,
+        2,
+        4
+      ],
+      "sim_seeds": [
+        1916087966,
+        1522400438,
+        195486764,
+        173080386,
+        1839436104,
+        1976382631,
+        2020971701,
+        73343722,
+        1397875235,
+        92547943,
+        2062184094,
+        373834387,
+        1026551611,
+        332969392,
+        1386818713,
+        762112914,
+        672470931,
+        1937346078,
+        857644643,
+        789895861,
+        824342904,
+        1236621610,
+        307812677,
+        122686689
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:41:41+00:00",
+        "kst": "2026-12-06T20:41:41+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:43:41+00:00",
+        "kst": "2026-12-06T20:43:41+09:00"
+      },
+      "file": "round_000.npz",
+      "sha256": "31e80c0b61dfc3d7e3859f1b52574606ae046b16893fd6062610f1c1538bf4cd"
+    },
+    {
+      "round": 1,
+      "order": [
+        4,
+        0,
+        6,
+        11,
+        8,
+        3,
+        17,
+        5,
+        20,
+        21,
+        13,
+        10,
+        23,
+        2,
+        15,
+        9,
+        1,
+        7,
+        12,
+        19,
+        16,
+        22,
+        18,
+        14
+      ],
+      "sim_seeds": [
+        1716313625,
+        1336906191,
+        928985974,
+        395053991,
+        1848525163,
+        1470568547,
+        1182763979,
+        1824594020,
+        885446927,
+        1681774709,
+        653800945,
+        456261075,
+        1449256967,
+        802852542,
+        1901220089,
+        578762945,
+        657287226,
+        271925736,
+        317471661,
+        680691030,
+        1137804637,
+        699953797,
+        1028871716,
+        1813067590
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:42:41+00:00",
+        "kst": "2026-12-06T20:42:41+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:44:42+00:00",
+        "kst": "2026-12-06T20:44:42+09:00"
+      },
+      "file": "round_001.npz",
+      "sha256": "ced909eb1da4a9ad7fce62cff8b6a06881647909dd3f8b7e50abe59d29fa9670"
+    },
+    {
+      "round": 2,
+      "order": [
+        19,
+        16,
+        7,
+        15,
+        18,
+        8,
+        11,
+        1,
+        4,
+        0,
+        14,
+        22,
+        2,
+        10,
+        9,
+        23,
+        3,
+        17,
+        13,
+        21,
+        20,
+        5,
+        6,
+        12
+      ],
+      "sim_seeds": [
+        1831950138,
+        1188888371,
+        1362096113,
+        747536116,
+        1608031470,
+        879935937,
+        1983165375,
+        377711495,
+        1672382965,
+        1245686759,
+        1414109984,
+        1283337894,
+        304857013,
+        1657096601,
+        570526681,
+        1382372051,
+        1371411859,
+        261754044,
+        477571533,
+        487209631,
+        422132704,
+        1380346929,
+        1826077171,
+        1706850699
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:43:41+00:00",
+        "kst": "2026-12-06T20:43:41+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:45:42+00:00",
+        "kst": "2026-12-06T20:45:42+09:00"
+      },
+      "file": "round_002.npz",
+      "sha256": "3082a848b642ec33663d1e4531353eedb15d60e02433091dfde234f23f6eea29"
+    },
+    {
+      "round": 3,
+      "order": [
+        5,
+        11,
+        7,
+        18,
+        10,
+        14,
+        23,
+        20,
+        19,
+        17,
+        2,
+        0,
+        4,
+        16,
+        12,
+        6,
+        9,
+        15,
+        3,
+        1,
+        8,
+        21,
+        22,
+        13
+      ],
+      "sim_seeds": [
+        193349202,
+        674718259,
+        1063006289,
+        1165415480,
+        1471107809,
+        485264597,
+        1455352873,
+        1548065994,
+        220122805,
+        1771462372,
+        1443285829,
+        29346716,
+        1105133305,
+        1563548060,
+        1011300577,
+        613300990,
+        968862167,
+        374066847,
+        239029288,
+        377582195,
+        344314528,
+        705002309,
+        1312162586,
+        2137541932
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:44:42+00:00",
+        "kst": "2026-12-06T20:44:42+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:46:43+00:00",
+        "kst": "2026-12-06T20:46:43+09:00"
+      },
+      "file": "round_003.npz",
+      "sha256": "e31105aef2dfbe8f207f4dd26360091e1d48150a2b84f0d2fbb54c395c6304fb"
+    },
+    {
+      "round": 4,
+      "order": [
+        20,
+        5,
+        0,
+        14,
+        11,
+        12,
+        18,
+        13,
+        2,
+        16,
+        6,
+        1,
+        3,
+        15,
+        10,
+        21,
+        22,
+        23,
+        19,
+        9,
+        7,
+        17,
+        8,
+        4
+      ],
+      "sim_seeds": [
+        2033501642,
+        2051522461,
+        262608775,
+        1611080559,
+        1242876887,
+        1816810220,
+        1921330603,
+        1598727337,
+        748901354,
+        1711786912,
+        2058685296,
+        702246901,
+        836578444,
+        475937360,
+        648760257,
+        1146827934,
+        361175790,
+        1865410053,
+        1436930093,
+        1308866599,
+        755808559,
+        217204106,
+        1316999211,
+        1554181684
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:45:42+00:00",
+        "kst": "2026-12-06T20:45:42+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:47:43+00:00",
+        "kst": "2026-12-06T20:47:43+09:00"
+      },
+      "file": "round_004.npz",
+      "sha256": "bcbf1e13e4f5b3e2328cc46a46c8330cc6f94243c103a62414926143612e7a28"
+    },
+    {
+      "round": 5,
+      "order": [
+        16,
+        17,
+        18,
+        21,
+        1,
+        0,
+        3,
+        4,
+        19,
+        8,
+        9,
+        7,
+        20,
+        2,
+        22,
+        23,
+        11,
+        6,
+        15,
+        5,
+        12,
+        10,
+        14,
+        13
+      ],
+      "sim_seeds": [
+        790424557,
+        1589513681,
+        1577533482,
+        1416603082,
+        1125821468,
+        274720532,
+        1267764098,
+        1298509656,
+        1555708968,
+        1072584278,
+        703958425,
+        1167260105,
+        141840050,
+        1572379192,
+        114493489,
+        165018925,
+        2057812280,
+        425186711,
+        1619576702,
+        336813722,
+        244042861,
+        160334966,
+        1495432164,
+        728033876
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:46:43+00:00",
+        "kst": "2026-12-06T20:46:43+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:48:44+00:00",
+        "kst": "2026-12-06T20:48:44+09:00"
+      },
+      "file": "round_005.npz",
+      "sha256": "94bd240609c94a0006a0768313469e8aa902cd8bc729160eb4fd51ad644a1112"
+    },
+    {
+      "round": 6,
+      "order": [
+        6,
+        0,
+        16,
+        13,
+        15,
+        7,
+        10,
+        4,
+        14,
+        8,
+        11,
+        9,
+        19,
+        20,
+        12,
+        23,
+        3,
+        17,
+        21,
+        22,
+        2,
+        1,
+        18,
+        5
+      ],
+      "sim_seeds": [
+        57797747,
+        816929674,
+        225502344,
+        1584908221,
+        1532754386,
+        1151868766,
+        929659748,
+        1750557861,
+        1490944255,
+        20740709,
+        1625711015,
+        2130978606,
+        1374165804,
+        1412146443,
+        1109874563,
+        980881721,
+        1513242463,
+        684697500,
+        504256808,
+        1591025462,
+        208930064,
+        743407147,
+        1817840180,
+        845616030
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:47:43+00:00",
+        "kst": "2026-12-06T20:47:43+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:49:44+00:00",
+        "kst": "2026-12-06T20:49:44+09:00"
+      },
+      "file": "round_006.npz",
+      "sha256": "05ba92699c5feb7c70c0a1ed8b96762e1c4f7d976f6a86c7652571c3fa93f7dd"
+    },
+    {
+      "round": 7,
+      "order": [
+        13,
+        1,
+        4,
+        19,
+        15,
+        22,
+        3,
+        18,
+        0,
+        11,
+        17,
+        23,
+        2,
+        7,
+        9,
+        16,
+        8,
+        21,
+        10,
+        6,
+        14,
+        5,
+        12,
+        20
+      ],
+      "sim_seeds": [
+        311280948,
+        1544134554,
+        710755505,
+        1675947762,
+        1299969769,
+        635157910,
+        1401999981,
+        662894140,
+        1338487662,
+        920855257,
+        1562043494,
+        848723247,
+        972530738,
+        1603174349,
+        2003753703,
+        420171078,
+        1319392817,
+        260426193,
+        1272596192,
+        421810782,
+        1618699849,
+        372667360,
+        1748780918,
+        301758300
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:48:44+00:00",
+        "kst": "2026-12-06T20:48:44+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:50:45+00:00",
+        "kst": "2026-12-06T20:50:45+09:00"
+      },
+      "file": "round_007.npz",
+      "sha256": "cb24f7c8f99ecad0aeaba7c2556e9026a6edab274c7e881abe4316de8df0e1e6"
+    },
+    {
+      "round": 8,
+      "order": [
+        0,
+        4,
+        15,
+        21,
+        20,
+        16,
+        14,
+        8,
+        10,
+        23,
+        3,
+        13,
+        19,
+        5,
+        9,
+        22,
+        7,
+        11,
+        17,
+        18,
+        2,
+        6,
+        12,
+        1
+      ],
+      "sim_seeds": [
+        376251529,
+        1873791382,
+        1356458440,
+        2113666012,
+        239388493,
+        378055172,
+        166308977,
+        1151054317,
+        1815845681,
+        107583421,
+        914575633,
+        976647131,
+        1842904592,
+        32834946,
+        1620379201,
+        818168426,
+        1459660918,
+        2125880222,
+        306463054,
+        784042829,
+        1950574152,
+        1245636229,
+        1606719769,
+        1954109375
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:49:44+00:00",
+        "kst": "2026-12-06T20:49:44+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:50:45+00:00",
+        "kst": "2026-12-06T20:50:45+09:00"
+      },
+      "file": "round_008.npz",
+      "sha256": "eae8d1004b2a759ff800b931ef4fc99c85416ceeaeec8501d1943e24831c63e5"
+    },
+    {
+      "round": 9,
+      "order": [
+        17,
+        11,
+        18,
+        10,
+        20,
+        3,
+        13,
+        16,
+        19,
+        15,
+        12,
+        9,
+        21,
+        6,
+        8,
+        5,
+        4,
+        0,
+        23,
+        22,
+        7,
+        2,
+        1,
+        14
+      ],
+      "sim_seeds": [
+        1927498233,
+        348748956,
+        1117527476,
+        149463681,
+        211145135,
+        26546914,
+        1892664377,
+        1733375733,
+        1086061896,
+        582314913,
+        323594952,
+        826384636,
+        2144348699,
+        1157023253,
+        856517792,
+        772907828,
+        1726676985,
+        1877905956,
+        407174102,
+        1128905633,
+        1017466753,
+        421279523,
+        760553463,
+        2048049479
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:50:45+00:00",
+        "kst": "2026-12-06T20:50:45+09:00"
+      },
+      "collected": {
+        "utc": "2026-12-06T11:50:45+00:00",
+        "kst": "2026-12-06T20:50:45+09:00"
+      },
+      "file": "round_009.npz",
+      "sha256": "300fcc105e1e1076c543f9fdae3b66341b89612278829a6fd4e54321639ff40e"
+    }
+  ],
+  "backend": {
+    "name": "fake_boston",
+    "version": "1.0.4",
+    "num_qubits": 156,
+    "default_rep_delay": 0.00025,
+    "calibration_last_update": "2026-04-17 12:19:24+02:00",
+    "calibration_snapshot": "calibration_snapshot.json",
+    "calibration_snapshot_sha256": "d270c3b05cbbeb97fbfc36cac6f590487326026ff4cae1a9f6b232b858457b46"
+  },
+  "pair": {
+    "physical_qubits": [
+      14,
+      15
+    ],
+    "A": 14,
+    "B": 15,
+    "two_qubit_gate": "cz",
+    "selected_by": "rank 0 of the greedy disjoint list",
+    "selection_file": "pair_selection.json",
+    "selection_file_sha256": "90aff90e1170288a75a382b790352c3b89cecc33fdc2c025dbcc26c665e22de5"
+  },
+  "transpile": {
+    "optimization_level": 1,
+    "seed_transpiler": 20261128,
+    "initial_layout": [
+      14,
+      15
+    ]
+  },
+  "started": {
+    "utc": "2026-12-06T11:40:41+00:00",
+    "kst": "2026-12-06T20:40:41+09:00"
+  },
+  "sampler_options": {
+    "default_shots": 2000,
+    "dynamical_decoupling": {
+      "enable": false,
+      "sequence_type": "XX",
+      "extra_slack_distribution": "middle",
+      "scheduling_method": "alap",
+      "skip_reset_qubits": false
+    },
+    "execution": {
+      "init_qubits": true,
+      "rep_delay": null,
+      "scheduler_timing": false,
+      "stretch_values": false,
+      "meas_type": "classified"
+    },
+    "twirling": {
+      "enable_gates": false,
+      "enable_measure": false,
+      "group": "pauli",
+      "num_randomizations": "auto",
+      "shots_per_randomization": "auto",
+      "strategy": "active-accum"
+    },
+    "max_execution_time": null,
+    "simulator": {
+      "angle_decimals": 5,
+      "layer_noise_model": null,
+      "seed_simulator": null,
+      "warn_absent": true
+    },
+    "experimental": {},
+    "environment": {
+      "log_level": "WARNING",
+      "job_tags": [],
+      "private": false,
+      "max_execution_time": null,
+      "image": null
+    }
+  },
+  "session": {
+    "session_id": null
+  },
+  "round_counts": {
+    "DONE": 10
+  },
+  "validity": {
+    "planned_rounds": 10,
+    "stored_rounds": 10,
+    "fraction": 1.0,
+    "threshold": "4/5",
+    "rule_applies": true,
+    "valid": true
+  },
+  "finished": {
+    "utc": "2026-12-06T11:50:45+00:00",
+    "kst": "2026-12-06T20:50:45+09:00"
+  }
+}

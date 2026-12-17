@@ -1,0 +1,407 @@
+{
+  "schema": "chsh_ibm_run_manifest_v2",
+  "status": "PREPARED",
+  "created": {
+    "utc": "2026-12-08T04:33:57+00:00",
+    "kst": "2026-12-08T13:33:57+09:00"
+  },
+  "run_uid": "90e56ac38cfa",
+  "mode": "ibm",
+  "role": "pilot",
+  "kind": null,
+  "session_index": 9,
+  "plan": {
+    "rounds": 3,
+    "shots": 1000,
+    "pos_control": true
+  },
+  "deviation_from_plan": {},
+  "reference": {
+    "runs": [],
+    "checks": [
+      "pair [151, 152]: rank 0 of the greedy disjoint list"
+    ]
+  },
+  "rerun_of": null,
+  "seed": 20261128,
+  "angles": {
+    "a": 0.0,
+    "a_prime": 0.7853981633974483,
+    "b": 0.39269908169872414,
+    "b_prime": -0.39269908169872414
+  },
+  "settings": [
+    "ab",
+    "ab_prime",
+    "a_prime_b",
+    "a_prime_b_prime"
+  ],
+  "s_definition": "E(ab) + E(ab_prime) + E(a_prime_b) - E(a_prime_b_prime)",
+  "pos_control_theta": 0.2,
+  "qubit_roles": {
+    "A": "logical qubit 0, register ca",
+    "B": "logical qubit 1, register cb"
+  },
+  "circuits": {
+    "labels": [
+      "phi_plus__ab",
+      "phi_plus__ab_prime",
+      "phi_plus__a_prime_b",
+      "phi_plus__a_prime_b_prime",
+      "prod_00__ab",
+      "prod_00__ab_prime",
+      "prod_00__a_prime_b",
+      "prod_00__a_prime_b_prime",
+      "prod_11__ab",
+      "prod_11__ab_prime",
+      "prod_11__a_prime_b",
+      "prod_11__a_prime_b_prime",
+      "prod_0plus__ab",
+      "prod_0plus__ab_prime",
+      "prod_0plus__a_prime_b",
+      "prod_0plus__a_prime_b_prime",
+      "pos_control__ab",
+      "pos_control__ab_prime",
+      "pos_control__a_prime_b",
+      "pos_control__a_prime_b_prime",
+      "cal_00",
+      "cal_01",
+      "cal_10",
+      "cal_11"
+    ],
+    "logical_qpy": "circuits_logical.qpy",
+    "logical_qpy_sha256": "ada2ac156477c15a561f5298fde06b1ee9981ac3a3da9fe47f4b5aa236a8e8f1",
+    "isa_qpy": "circuits_isa.qpy",
+    "isa_qpy_sha256": "d731d977b3c44c7ad2266a8d51b315beb6f1d5d3a851cb3907154fadf60bf604",
+    "isa_report": [
+      {
+        "label": "phi_plus__ab",
+        "ops": {
+          "rz": 8,
+          "sx": 5,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__ab_prime",
+        "ops": {
+          "rz": 8,
+          "sx": 5,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__a_prime_b",
+        "ops": {
+          "rz": 10,
+          "sx": 6,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__a_prime_b_prime",
+        "ops": {
+          "rz": 10,
+          "sx": 6,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "prod_00__ab",
+        "ops": {
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__ab_prime",
+        "ops": {
+          "rz": 2,
+          "sx": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__a_prime_b_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_11__ab",
+        "ops": {
+          "x": 2,
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__ab_prime",
+        "ops": {
+          "x": 2,
+          "rz": 2,
+          "sx": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__a_prime_b_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_0plus__ab",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__ab_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__a_prime_b",
+        "ops": {
+          "rz": 6,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__a_prime_b_prime",
+        "ops": {
+          "rz": 6,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "pos_control__ab",
+        "ops": {
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "pos_control__ab_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 9
+      },
+      {
+        "label": "pos_control__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "pos_control__a_prime_b_prime",
+        "ops": {
+          "rz": 6,
+          "sx": 5,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 9
+      },
+      {
+        "label": "cal_00",
+        "ops": {
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 1
+      },
+      {
+        "label": "cal_01",
+        "ops": {
+          "measure": 2,
+          "x": 1,
+          "barrier": 1
+        },
+        "depth": 2
+      },
+      {
+        "label": "cal_10",
+        "ops": {
+          "measure": 2,
+          "x": 1,
+          "barrier": 1
+        },
+        "depth": 2
+      },
+      {
+        "label": "cal_11",
+        "ops": {
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 2
+      }
+    ]
+  },
+  "estimate": {
+    "formula": "2 + 0.00035 * circuits * shots seconds per job",
+    "executions_per_round": 24000,
+    "seconds_per_round": 10.4,
+    "seconds_total": 31.200000000000003
+  },
+  "versions": {
+    "python": "3.12.3",
+    "qiskit": "2.6.1",
+    "qiskit-ibm-runtime": "0.52.1",
+    "qiskit-aer": "0.18.2",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "scripts": {
+    "files": {
+      "chsh_ibm_run.py": "a0ac6090393fb724b30dbfc842df1caca3f265a214bb5bce6352f1e0bbdd76c7",
+      "chsh_ibm_analyze.py": "e17e3a8fc0070e4bce7d2423424843bed7d4f00bb51761cea9a14a26f9fc32aa",
+      "selectivity_gate.py": "eabab37e64412d2f4c000cc9a11e877187d537fa96b6b7c38f65bb6badb02516"
+    },
+    "git_commit": "caa1815941ef511b1c17e345e994433c6181e28d",
+    "git_dirty_scripts": false,
+    "digest": "4dcde6702343ef54f5ef6db234956a96d2b3d5f7673bf1a4977043f7ce3e20ea"
+  },
+  "plan_record": {
+    "records": [
+      {
+        "file": "2026-11-28_1548_bell_confounding_ibm_run_plan.md",
+        "sha256": "5b17df5c698978cdbb6bd363af53f3dedb57acf423e4967005073d9edee4a00b",
+        "verified": true
+      },
+      {
+        "file": "2026-11-29_2328_bell_confounding_ibm_run_plan_addendum_A1.md",
+        "sha256": "e0eda42517b3f6d96bb08797764c402d483e84732d523fc0a4fa46ecaa6267ee",
+        "verified": true
+      },
+      {
+        "file": "2026-12-06_2022_bell_confounding_ibm_run_plan_addendum_A2.md",
+        "sha256": "cf5a28d01a0b89f5c87d5008fb4d341a981fb889e45b1c5899736a2cb6278f11",
+        "verified": true
+      }
+    ],
+    "digest": "ca70c270450534a8c536669a667b5780c316a4cadc8ae99896ace02702b832c0"
+  },
+  "args": {
+    "backend": "ibm_boston",
+    "rounds": null,
+    "shots": null,
+    "pair": null,
+    "pair_rank": 0,
+    "seed": 20261128,
+    "max_pending": 3,
+    "allow_unfrozen": false
+  },
+  "private_file": "manifest_private.json",
+  "rounds": [],
+  "backend": {
+    "name": "ibm_boston",
+    "version": "1.0.4",
+    "num_qubits": 156,
+    "default_rep_delay": 0.00025,
+    "calibration_last_update": "2026-12-08 12:07:41+09:00",
+    "calibration_snapshot": "calibration_snapshot.json",
+    "calibration_snapshot_sha256": "cf36595f47010e33d0417f3a0275205c561da3f92f19565d6413ca72547d4fe1"
+  },
+  "pair": {
+    "physical_qubits": [
+      151,
+      152
+    ],
+    "A": 151,
+    "B": 152,
+    "two_qubit_gate": "cz",
+    "selected_by": "rank 0 of the greedy disjoint list",
+    "selection_file": "pair_selection.json",
+    "selection_file_sha256": "c3dcad17d1cab924de80b4b4967aae5ba23954d4b949c0e70016c13334281c67"
+  },
+  "transpile": {
+    "optimization_level": 1,
+    "seed_transpiler": 20261128,
+    "initial_layout": [
+      151,
+      152
+    ]
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "schema": "chsh_ibm_run_manifest_v2",
+  "status": "COMPLETED",
+  "created": {
+    "utc": "2026-12-06T11:38:16+00:00",
+    "kst": "2026-12-06T20:38:16+09:00"
+  },
+  "run_uid": "69224254811e",
+  "mode": "ideal",
+  "role": "primary",
+  "kind": null,
+  "session_index": 0,
+  "plan": {
+    "rounds": 15,
+    "shots": 2000,
+    "pos_control": true
+  },
+  "deviation_from_plan": {},
+  "reference": {
+    "runs": [],
+    "checks": []
+  },
+  "rerun_of": null,
+  "seed": 20261128,
+  "angles": {
+    "a": 0.0,
+    "a_prime": 0.7853981633974483,
+    "b": 0.39269908169872414,
+    "b_prime": -0.39269908169872414
+  },
+  "settings": [
+    "ab",
+    "ab_prime",
+    "a_prime_b",
+    "a_prime_b_prime"
+  ],
+  "s_definition": "E(ab) + E(ab_prime) + E(a_prime_b) - E(a_prime_b_prime)",
+  "pos_control_theta": 0.2,
+  "qubit_roles": {
+    "A": "logical qubit 0, register ca",
+    "B": "logical qubit 1, register cb"
+  },
+  "circuits": {
+    "labels": [
+      "phi_plus__ab",
+      "phi_plus__ab_prime",
+      "phi_plus__a_prime_b",
+      "phi_plus__a_prime_b_prime",
+      "prod_00__ab",
+      "prod_00__ab_prime",
+      "prod_00__a_prime_b",
+      "prod_00__a_prime_b_prime",
+      "prod_11__ab",
+      "prod_11__ab_prime",
+      "prod_11__a_prime_b",
+      "prod_11__a_prime_b_prime",
+      "prod_0plus__ab",
+      "prod_0plus__ab_prime",
+      "prod_0plus__a_prime_b",
+      "prod_0plus__a_prime_b_prime",
+      "pos_control__ab",
+      "pos_control__ab_prime",
+      "pos_control__a_prime_b",
+      "pos_control__a_prime_b_prime",
+      "cal_00",
+      "cal_01",
+      "cal_10",
+      "cal_11"
+    ],
+    "logical_qpy": "circuits_logical.qpy",
+    "logical_qpy_sha256": "ada2ac156477c15a561f5298fde06b1ee9981ac3a3da9fe47f4b5aa236a8e8f1"
+  },
+  "estimate": {
+    "formula": "2 + 0.00035 * circuits * shots seconds per job",
+    "executions_per_round": 48000,
+    "seconds_per_round": 18.8,
+    "seconds_total": 282.0
+  },
+  "versions": {
+    "python": "3.12.3",
+    "qiskit": "2.6.1",
+    "qiskit-ibm-runtime": "0.52.1",
+    "qiskit-aer": "0.18.2",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "scripts": {
+    "files": {
+      "chsh_ibm_run.py": "a0ac6090393fb724b30dbfc842df1caca3f265a214bb5bce6352f1e0bbdd76c7",
+      "chsh_ibm_analyze.py": "e17e3a8fc0070e4bce7d2423424843bed7d4f00bb51761cea9a14a26f9fc32aa",
+      "selectivity_gate.py": "eabab37e64412d2f4c000cc9a11e877187d537fa96b6b7c38f65bb6badb02516"
+    },
+    "git_commit": "fcc4ddf4dfd71d91b9051a0c0a40cd5e890e4645",
+    "git_dirty_scripts": false,
+    "digest": "4dcde6702343ef54f5ef6db234956a96d2b3d5f7673bf1a4977043f7ce3e20ea"
+  },
+  "plan_record": {
+    "records": [
+      {
+        "file": "2026-11-28_1548_bell_confounding_ibm_run_plan.md",
+        "sha256": "5b17df5c698978cdbb6bd363af53f3dedb57acf423e4967005073d9edee4a00b",
+        "verified": true
+      },
+      {
+        "file": "2026-11-29_2328_bell_confounding_ibm_run_plan_addendum_A1.md",
+        "sha256": "e0eda42517b3f6d96bb08797764c402d483e84732d523fc0a4fa46ecaa6267ee",
+        "verified": true
+      },
+      {
+        "file": "2026-12-06_2022_bell_confounding_ibm_run_plan_addendum_A2.md",
+        "sha256": "cf5a28d01a0b89f5c87d5008fb4d341a981fb889e45b1c5899736a2cb6278f11",
+        "verified": true
+      }
+    ],
+    "digest": "ca70c270450534a8c536669a667b5780c316a4cadc8ae99896ace02702b832c0"
+  },
+  "args": {
+    "backend": null,
+    "rounds": null,
+    "shots": null,
+    "pair": null,
+    "pair_rank": 0,
+    "seed": 20261128,
+    "max_pending": 3,
+    "allow_unfrozen": false
+  },
+  "private_file": "manifest_private.json",
+  "rounds": [
+    {
+      "round": 0,
+      "order": [
+        16,
+        21,
+        17,
+        3,
+        22,
+        10,
+        5,
+        0,
+        19,
+        15,
+        9,
+        8,
+        13,
+        11,
+        7,
+        1,
+        23,
+        20,
+        12,
+        18,
+        14,
+        6,
+        2,
+        4
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        0
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_000.npz",
+      "sha256": "d51a852472cc4adc77d996ec9a0c465b02991c67a2168acfef48e0385dacbabd"
+    },
+    {
+      "round": 1,
+      "order": [
+        4,
+        0,
+        6,
+        11,
+        8,
+        3,
+        17,
+        5,
+        20,
+        21,
+        13,
+        10,
+        23,
+        2,
+        15,
+        9,
+        1,
+        7,
+        12,
+        19,
+        16,
+        22,
+        18,
+        14
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        1
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_001.npz",
+      "sha256": "8ed73049a559df35d74ae38a67273ee3bd62608c1c52d397120c9273ff3e43f6"
+    },
+    {
+      "round": 2,
+      "order": [
+        19,
+        16,
+        7,
+        15,
+        18,
+        8,
+        11,
+        1,
+        4,
+        0,
+        14,
+        22,
+        2,
+        10,
+        9,
+        23,
+        3,
+        17,
+        13,
+        21,
+        20,
+        5,
+        6,
+        12
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        2
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_002.npz",
+      "sha256": "a3d4445ddd4cff0f1cb857ead7d564f1dadccf323c9ea34aacf9a4472a7705bf"
+    },
+    {
+      "round": 3,
+      "order": [
+        5,
+        11,
+        7,
+        18,
+        10,
+        14,
+        23,
+        20,
+        19,
+        17,
+        2,
+        0,
+        4,
+        16,
+        12,
+        6,
+        9,
+        15,
+        3,
+        1,
+        8,
+        21,
+        22,
+        13
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        3
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_003.npz",
+      "sha256": "44618f4cc9b0014aa8eb4d3178d5a6d1a5e5c51a7206beedb4031552aac0b1b4"
+    },
+    {
+      "round": 4,
+      "order": [
+        20,
+        5,
+        0,
+        14,
+        11,
+        12,
+        18,
+        13,
+        2,
+        16,
+        6,
+        1,
+        3,
+        15,
+        10,
+        21,
+        22,
+        23,
+        19,
+        9,
+        7,
+        17,
+        8,
+        4
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        4
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_004.npz",
+      "sha256": "b357af50cf55c980d2b6b1e0c5fb2fa86c71875a139a519887e7116840d3651a"
+    },
+    {
+      "round": 5,
+      "order": [
+        16,
+        17,
+        18,
+        21,
+        1,
+        0,
+        3,
+        4,
+        19,
+        8,
+        9,
+        7,
+        20,
+        2,
+        22,
+        23,
+        11,
+        6,
+        15,
+        5,
+        12,
+        10,
+        14,
+        13
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        5
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_005.npz",
+      "sha256": "d768410e00cfd7e9b7ce816a576c6a9f0aa42be9e149c38535452273ac8ab8f1"
+    },
+    {
+      "round": 6,
+      "order": [
+        6,
+        0,
+        16,
+        13,
+        15,
+        7,
+        10,
+        4,
+        14,
+        8,
+        11,
+        9,
+        19,
+        20,
+        12,
+        23,
+        3,
+        17,
+        21,
+        22,
+        2,
+        1,
+        18,
+        5
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        6
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_006.npz",
+      "sha256": "7755b92fbeab615db5967b02ee56c9100dcfd4cf6b0046f70e383c14bef3416b"
+    },
+    {
+      "round": 7,
+      "order": [
+        13,
+        1,
+        4,
+        19,
+        15,
+        22,
+        3,
+        18,
+        0,
+        11,
+        17,
+        23,
+        2,
+        7,
+        9,
+        16,
+        8,
+        21,
+        10,
+        6,
+        14,
+        5,
+        12,
+        20
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        7
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_007.npz",
+      "sha256": "0a079b38cc3e71be07bb482de0fc1b857cf91149e49ccae5bf89b4715e0f9306"
+    },
+    {
+      "round": 8,
+      "order": [
+        0,
+        4,
+        15,
+        21,
+        20,
+        16,
+        14,
+        8,
+        10,
+        23,
+        3,
+        13,
+        19,
+        5,
+        9,
+        22,
+        7,
+        11,
+        17,
+        18,
+        2,
+        6,
+        12,
+        1
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        8
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_008.npz",
+      "sha256": "65c3de2e82cd7e82be40344bda6c7e78e45b689f2e62b27b0b66e78002b1b4ee"
+    },
+    {
+      "round": 9,
+      "order": [
+        17,
+        11,
+        18,
+        10,
+        20,
+        3,
+        13,
+        16,
+        19,
+        15,
+        12,
+        9,
+        21,
+        6,
+        8,
+        5,
+        4,
+        0,
+        23,
+        22,
+        7,
+        2,
+        1,
+        14
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        9
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:16+00:00",
+        "kst": "2026-12-06T20:38:16+09:00"
+      },
+      "file": "round_009.npz",
+      "sha256": "3edc9a5a59ac27f5d74e08470d41a157c45d1b6de307eeb64bb56b5ba14a58d8"
+    },
+    {
+      "round": 10,
+      "order": [
+        11,
+        0,
+        10,
+        22,
+        17,
+        12,
+        15,
+        19,
+        16,
+        6,
+        14,
+        1,
+        20,
+        13,
+        23,
+        7,
+        3,
+        8,
+        4,
+        5,
+        9,
+        2,
+        21,
+        18
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        10
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "file": "round_010.npz",
+      "sha256": "6552d6993adcfb627ea52b6eb1d685226e750698b0c67d93ef05c351d81edeef"
+    },
+    {
+      "round": 11,
+      "order": [
+        12,
+        15,
+        21,
+        16,
+        6,
+        2,
+        0,
+        3,
+        4,
+        19,
+        22,
+        7,
+        10,
+        13,
+        14,
+        5,
+        9,
+        23,
+        20,
+        1,
+        11,
+        8,
+        18,
+        17
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        11
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "file": "round_011.npz",
+      "sha256": "e6bca6c445754ea47a0bc9d1562735043861ab4a10dc22d7f8272e2780e876d7"
+    },
+    {
+      "round": 12,
+      "order": [
+        9,
+        21,
+        7,
+        5,
+        4,
+        22,
+        10,
+        17,
+        8,
+        14,
+        18,
+        13,
+        3,
+        0,
+        19,
+        15,
+        2,
+        23,
+        16,
+        11,
+        12,
+        6,
+        1,
+        20
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        12
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "file": "round_012.npz",
+      "sha256": "fba97b1b1df548217b0243a7d8517415df8bb6541d51ac0fe7772012e72b88a4"
+    },
+    {
+      "round": 13,
+      "order": [
+        11,
+        10,
+        9,
+        7,
+        23,
+        22,
+        2,
+        19,
+        21,
+        0,
+        1,
+        12,
+        8,
+        16,
+        5,
+        3,
+        18,
+        17,
+        15,
+        4,
+        13,
+        6,
+        14,
+        20
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        13
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "file": "round_013.npz",
+      "sha256": "f9ecb642f45047ee037c31f8951aeea6b04581fc4c9032f14808674d03edeb0d"
+    },
+    {
+      "round": 14,
+      "order": [
+        5,
+        1,
+        21,
+        9,
+        4,
+        22,
+        8,
+        20,
+        15,
+        18,
+        19,
+        3,
+        2,
+        17,
+        14,
+        23,
+        0,
+        12,
+        13,
+        7,
+        6,
+        10,
+        16,
+        11
+      ],
+      "job_id": null,
+      "status": "DONE",
+      "submitted": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "sim_seed": [
+        20261128,
+        7,
+        0,
+        14
+      ],
+      "collected": {
+        "utc": "2026-12-06T11:38:17+00:00",
+        "kst": "2026-12-06T20:38:17+09:00"
+      },
+      "file": "round_014.npz",
+      "sha256": "f6c95c9ffe3d5026e347be23b9acd39bcd5864ea69568a68b6941d54af61a657"
+    }
+  ],
+  "started": {
+    "utc": "2026-12-06T11:38:16+00:00",
+    "kst": "2026-12-06T20:38:16+09:00"
+  },
+  "round_counts": {
+    "DONE": 15
+  },
+  "validity": {
+    "planned_rounds": 15,
+    "stored_rounds": 15,
+    "fraction": 1.0,
+    "threshold": "4/5",
+    "rule_applies": true,
+    "valid": true
+  },
+  "finished": {
+    "utc": "2026-12-06T11:38:17+00:00",
+    "kst": "2026-12-06T20:38:17+09:00"
+  }
+}

@@ -1,0 +1,10 @@
+# Versions recorded by the stored runs of the revised version (Python 3.12.3;
+# the figures were drawn with Python 3.13).
+# The scripts of the first arXiv version (../src) use ../requirements.txt.
+qiskit==2.6.1
+qiskit-aer==0.18.2          # fake mode of ibm_chsh, and bell_exp4
+qiskit-ibm-runtime==0.52.1  # fake and ibm modes of ibm_chsh only
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2          # the three figure folders
+fonttools==4.67.0           # only for byte-identical figure PDFs

@@ -1,0 +1,57 @@
+{
+  "schema": "bell_exp4_rerun_v1",
+  "created": {
+    "utc": "2026-12-07T23:40:10+00:00",
+    "kst": "2026-12-08T08:40:10+09:00"
+  },
+  "status": "COMPLETED",
+  "plan": {
+    "trials": 10,
+    "shots": 10000,
+    "seed": 20261206
+  },
+  "used": {
+    "trials": 10,
+    "shots": 10000,
+    "seed": 20261206
+  },
+  "deviation_from_plan": null,
+  "criteria": {
+    "choi_tolerance": 1e-10,
+    "pipeline_z": 5.0
+  },
+  "conditions": [
+    "obs",
+    "pp_a0",
+    "pp_a1",
+    "rc_a0",
+    "rc_a1"
+  ],
+  "simulator": {
+    "class": "qiskit_aer.primitives.SamplerV2",
+    "noise": null,
+    "jobs": "one per circuit"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "qiskit": "2.6.1",
+    "qiskit_aer": "0.18.2",
+    "numpy": "2.5.3"
+  },
+  "script": {
+    "file": "exp4_intervention_rerun.py",
+    "sha256": "fd710a6890c08b17bdbf6ce71866b620960ce8155a0f7474541d2116022eb407",
+    "git_commit": "d68be05ad32af5737ab3a71fd06f32be6fe24b73",
+    "git_dirty_script": false
+  },
+  "criterion_record": {
+    "file": "2026-12-06_2316_bell_confounding_exp4_equivalence_criterion.md",
+    "sha256_expected": "9e21dcb88b2284b668e1660484d912885db44f0988db1cf4dabd00dc5e5a58a9",
+    "sha256_found": "9e21dcb88b2284b668e1660484d912885db44f0988db1cf4dabd00dc5e5a58a9",
+    "verified": true
+  },
+  "finished": {
+    "utc": "2026-12-07T23:40:36+00:00",
+    "kst": "2026-12-08T08:40:36+09:00"
+  }
+}

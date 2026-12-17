@@ -1,0 +1,72 @@
+{
+  "schema": "bell_exp3_rerun_v1",
+  "created": {
+    "utc": "2026-12-13T06:20:23+00:00",
+    "kst": "2026-12-13T15:20:23+09:00"
+  },
+  "status": "COMPLETED",
+  "plan": {
+    "theta_points": 25,
+    "trials": 5,
+    "shots": 10000,
+    "seed": 20261213
+  },
+  "used": {
+    "theta_points": 25,
+    "trials": 5,
+    "shots": 10000,
+    "seed": 20261213
+  },
+  "deviation_from_plan": null,
+  "criterion_record": null,
+  "checks": {
+    "exact_tolerance": 1e-10,
+    "pipeline_z": 5.0
+  },
+  "state": "cos(theta) |00> + sin(theta) |11>: ry(2 theta) on A, CX from A to B",
+  "theta": "equally spaced in [0, pi/2], both ends included",
+  "settings": {
+    "ab": {
+      "A": 0.0,
+      "B": 0.39269908169872414,
+      "sign_in_S": 1
+    },
+    "ab_prime": {
+      "A": 0.0,
+      "B": -0.39269908169872414,
+      "sign_in_S": 1
+    },
+    "a_prime_b": {
+      "A": 0.7853981633974483,
+      "B": 0.39269908169872414,
+      "sign_in_S": 1
+    },
+    "a_prime_b_prime": {
+      "A": 0.7853981633974483,
+      "B": -0.39269908169872414,
+      "sign_in_S": -1
+    }
+  },
+  "measurement": "ry(-2 angle) before a Z measurement; bit 0 is +1",
+  "simulator": {
+    "class": "qiskit.primitives.StatevectorSampler",
+    "noise": null,
+    "jobs": "one per circuit",
+    "seeding": "one numpy Generator per run"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "qiskit": "2.6.1",
+    "numpy": "2.5.3"
+  },
+  "script": {
+    "file": "exp3_cs_sweep_rerun.py",
+    "sha256": "1005c9c55bfd7ec052a2db2e4e18ce8ae236800d16c8bff67fd8b75af8a04a84",
+    "git_commit": "5e7e2856bcca27c6de69cf9ca59241dff7ca4447",
+    "git_dirty_script": false
+  },
+  "finished": {
+    "utc": "2026-12-13T06:20:29+00:00",
+    "kst": "2026-12-13T15:20:29+09:00"
+  }
+}

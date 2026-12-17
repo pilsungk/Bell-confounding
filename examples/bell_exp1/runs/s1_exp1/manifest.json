@@ -1,0 +1,93 @@
+{
+  "schema": "bell_exp1_rerun_v1",
+  "created": {
+    "utc": "2026-12-08T03:29:04+00:00",
+    "kst": "2026-12-08T12:29:04+09:00"
+  },
+  "status": "COMPLETED",
+  "plan": {
+    "trials": 10,
+    "shots": 10000,
+    "seed": 20261208
+  },
+  "used": {
+    "trials": 10,
+    "shots": 10000,
+    "seed": 20261208
+  },
+  "deviation_from_plan": null,
+  "criteria": {
+    "pipeline_z": 5.0,
+    "alpha_gate": 0.01,
+    "gate_power": 0.8,
+    "pos_control_theta": 0.2
+  },
+  "states_prepared": [
+    "phi_plus",
+    "prod_00",
+    "prod_11",
+    "prod_0plus",
+    "pos_control"
+  ],
+  "states_reported": [
+    "phi_plus",
+    "prod_00",
+    "prod_11",
+    "prod_0plus",
+    "mix_00_11",
+    "pos_control"
+  ],
+  "settings": {
+    "ab": {
+      "A": "Z",
+      "B": "Z"
+    },
+    "ab_prime": {
+      "A": "Z",
+      "B": "X"
+    },
+    "a_prime_b": {
+      "A": "X",
+      "B": "Z"
+    },
+    "a_prime_b_prime": {
+      "A": "X",
+      "B": "X"
+    }
+  },
+  "simulator": {
+    "class": "qiskit.primitives.StatevectorSampler",
+    "noise": null,
+    "jobs": "one per circuit",
+    "seeding": "one numpy Generator per run"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "qiskit": "2.6.1",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "script": {
+    "file": "exp1_framework_rerun.py",
+    "sha256": "f15655e3efb6a77d8804920e06a101635263816e32c1308e93c26510ade7c804",
+    "git_commit": "b79312e3dbb401a0902e13da07ebee0325439bac",
+    "git_dirty_script": false
+  },
+  "gate": {
+    "file": "selectivity_gate.py",
+    "relative_path": "../ibm_chsh/selectivity_gate.py",
+    "sha256_expected": "eabab37e64412d2f4c000cc9a11e877187d537fa96b6b7c38f65bb6badb02516",
+    "sha256_found": "eabab37e64412d2f4c000cc9a11e877187d537fa96b6b7c38f65bb6badb02516",
+    "verified": true
+  },
+  "criterion_record": {
+    "file": "2026-12-08_1134_bell_confounding_exp1_rerun_criterion.md",
+    "sha256_expected": "f41823b4380147810c3e06c69352610b2937453a528f6ac7852b00124498c041",
+    "sha256_found": "f41823b4380147810c3e06c69352610b2937453a528f6ac7852b00124498c041",
+    "verified": true
+  },
+  "finished": {
+    "utc": "2026-12-08T03:29:07+00:00",
+    "kst": "2026-12-08T12:29:07+09:00"
+  }
+}

@@ -1,0 +1,1207 @@
+{
+  "manifest_sha256": "f6688f6f5ba8a95f0e6ca81c65c42b3ecf5da1df7d004deeb539f2783a31378d",
+  "exact": {
+    "phi_plus": {
+      "purity_global": 1.0,
+      "purity_a": 0.5,
+      "purity_b": 0.5,
+      "entropy_a_bits": 1.0,
+      "entropy_b_bits": 1.0,
+      "E": {
+        "ab": 1.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 1.0
+      },
+      "mA": {
+        "ab": 0.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mB": {
+        "ab": 0.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "probabilities": {
+        "ab": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "ab_prime": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "a_prime_b": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "a_prime_b_prime": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ]
+      },
+      "E_ZZ": 1.0,
+      "E_XX": 1.0,
+      "W": 2.0
+    },
+    "prod_00": {
+      "purity_global": 1.0,
+      "purity_a": 1.0,
+      "purity_b": 1.0,
+      "entropy_a_bits": 0.0,
+      "entropy_b_bits": 0.0,
+      "E": {
+        "ab": 1.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mA": {
+        "ab": 1.0,
+        "ab_prime": 1.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mB": {
+        "ab": 1.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 1.0,
+        "a_prime_b_prime": 0.0
+      },
+      "probabilities": {
+        "ab": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ab_prime": [
+          0.5,
+          0.5,
+          0.0,
+          0.0
+        ],
+        "a_prime_b": [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ],
+        "a_prime_b_prime": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "E_ZZ": 1.0,
+      "E_XX": 0.0,
+      "W": 1.0
+    },
+    "prod_11": {
+      "purity_global": 1.0,
+      "purity_a": 1.0,
+      "purity_b": 1.0,
+      "entropy_a_bits": 0.0,
+      "entropy_b_bits": 0.0,
+      "E": {
+        "ab": 1.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mA": {
+        "ab": -1.0,
+        "ab_prime": -1.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mB": {
+        "ab": -1.0,
+        "ab_prime": 0.0,
+        "a_prime_b": -1.0,
+        "a_prime_b_prime": 0.0
+      },
+      "probabilities": {
+        "ab": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "ab_prime": [
+          0.0,
+          0.0,
+          0.5,
+          0.5
+        ],
+        "a_prime_b": [
+          0.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "a_prime_b_prime": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "E_ZZ": 1.0,
+      "E_XX": 0.0,
+      "W": 1.0
+    },
+    "prod_0plus": {
+      "purity_global": 1.0,
+      "purity_a": 1.0,
+      "purity_b": 1.0,
+      "entropy_a_bits": 0.0,
+      "entropy_b_bits": 0.0,
+      "E": {
+        "ab": 0.0,
+        "ab_prime": 1.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mA": {
+        "ab": 1.0,
+        "ab_prime": 1.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mB": {
+        "ab": 0.0,
+        "ab_prime": 1.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 1.0
+      },
+      "probabilities": {
+        "ab": [
+          0.5,
+          0.5,
+          0.0,
+          0.0
+        ],
+        "ab_prime": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "a_prime_b": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "a_prime_b_prime": [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "E_ZZ": 0.0,
+      "E_XX": 0.0,
+      "W": 0.0
+    },
+    "mix_00_11": {
+      "purity_global": 0.5,
+      "purity_a": 0.5,
+      "purity_b": 0.5,
+      "entropy_a_bits": 1.0,
+      "entropy_b_bits": 1.0,
+      "E": {
+        "ab": 1.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mA": {
+        "ab": 0.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mB": {
+        "ab": 0.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "probabilities": {
+        "ab": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "ab_prime": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "a_prime_b": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "a_prime_b_prime": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "E_ZZ": 1.0,
+      "E_XX": 0.0,
+      "W": 1.0
+    },
+    "pos_control": {
+      "purity_global": 1.0,
+      "purity_a": 1.0,
+      "purity_b": 1.0,
+      "entropy_a_bits": 0.0,
+      "entropy_b_bits": 0.0,
+      "E": {
+        "ab": 1.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.0
+      },
+      "mA": {
+        "ab": 1.0,
+        "ab_prime": 0.9800665778412417,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.1986693307950613
+      },
+      "mB": {
+        "ab": 1.0,
+        "ab_prime": 0.0,
+        "a_prime_b": 1.0,
+        "a_prime_b_prime": 0.0
+      },
+      "probabilities": {
+        "ab": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ab_prime": [
+          0.49501664446031046,
+          0.49501664446031046,
+          0.004983355539689566,
+          0.004983355539689566
+        ],
+        "a_prime_b": [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ],
+        "a_prime_b_prime": [
+          0.29966733269876533,
+          0.29966733269876533,
+          0.20033266730123467,
+          0.20033266730123467
+        ]
+      },
+      "E_ZZ": 1.0,
+      "E_XX": 0.0,
+      "W": 1.0
+    }
+  },
+  "finite_shot": {
+    "phi_plus": {
+      "trials": 10,
+      "shots_per_setting_total": 100000,
+      "E": {
+        "ab": {
+          "estimate": 1.0,
+          "ci95": [
+            0.999923173774834,
+            1.0
+          ],
+          "same_outcome_shots": 100000,
+          "n": 100000,
+          "theory": 1.0
+        },
+        "ab_prime": {
+          "estimate": 0.01182,
+          "ci95": [
+            0.005622147631821006,
+            0.018016944282197356
+          ],
+          "same_outcome_shots": 50591,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b": {
+          "estimate": -0.00592,
+          "ci95": [
+            -0.012117495272377377,
+            0.0002779500836305182
+          ],
+          "same_outcome_shots": 49704,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b_prime": {
+          "estimate": 1.0,
+          "ci95": [
+            0.999923173774834,
+            1.0
+          ],
+          "same_outcome_shots": 100000,
+          "n": 100000,
+          "theory": 1.0
+        }
+      },
+      "mA": {
+        "ab": -0.001,
+        "ab_prime": -0.00116,
+        "a_prime_b": 0.00056,
+        "a_prime_b_prime": -0.0003
+      },
+      "mB": {
+        "ab": -0.001,
+        "ab_prime": -0.00254,
+        "a_prime_b": -0.00308,
+        "a_prime_b_prime": -0.0003
+      },
+      "E_ZZ": 1.0,
+      "E_XX": 1.0,
+      "W": {
+        "estimate": 2.0,
+        "se": 0.0,
+        "ci95_normal": [
+          2.0,
+          2.0
+        ],
+        "theory": 2.0
+      },
+      "by_trial": {
+        "E_ZZ": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "E_XX": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "W": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ]
+      },
+      "trial_sd": {
+        "E_ZZ": 0.0,
+        "E_XX": 0.0,
+        "W": 0.0
+      },
+      "d": {
+        "var_a__alice_a": 0.00015999999999999999,
+        "var_a__alice_a_prime": 0.0008599999999999999,
+        "var_b__bob_b": 0.00208,
+        "var_b__bob_b_prime": -0.0022400000000000002
+      },
+      "delta_hat": 0.005339999999999999,
+      "gate": {
+        "passed": true,
+        "alpha_used": 0.01,
+        "alpha_eff": 0.0025,
+        "correction_method": "bonferroni",
+        "n_tests": 4,
+        "per_test_pvalues": {
+          "var_a__alice_a": 0.9714600861454246,
+          "var_a__alice_a_prime": 0.8475057711630775,
+          "var_b__bob_b": 0.6418576210311758,
+          "var_b__bob_b_prime": 0.6164557675176563
+        },
+        "per_test_method": {
+          "var_a__alice_a": "chi2_contingency",
+          "var_a__alice_a_prime": "chi2_contingency",
+          "var_b__bob_b": "chi2_contingency",
+          "var_b__bob_b_prime": "chi2_contingency"
+        },
+        "n_per_stratum": {
+          "ab": 100000,
+          "ab_prime": 100000,
+          "a_prime_b": 100000,
+          "a_prime_b_prime": 100000
+        }
+      },
+      "gate_detectable_difference": 0.017284638536050192
+    },
+    "prod_00": {
+      "trials": 10,
+      "shots_per_setting_total": 100000,
+      "E": {
+        "ab": {
+          "estimate": 1.0,
+          "ci95": [
+            0.999923173774834,
+            1.0
+          ],
+          "same_outcome_shots": 100000,
+          "n": 100000,
+          "theory": 1.0
+        },
+        "ab_prime": {
+          "estimate": -0.00018,
+          "ci95": [
+            -0.0063778242658592,
+            0.006017838094580119
+          ],
+          "same_outcome_shots": 49991,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b": {
+          "estimate": -0.00274,
+          "ci95": [
+            -0.008937702764122979,
+            0.0034579132679801727
+          ],
+          "same_outcome_shots": 49863,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b_prime": {
+          "estimate": -0.00114,
+          "ci95": [
+            -0.007337783462474823,
+            0.005057871044371609
+          ],
+          "same_outcome_shots": 49943,
+          "n": 100000,
+          "theory": 0.0
+        }
+      },
+      "mA": {
+        "ab": 1.0,
+        "ab_prime": 1.0,
+        "a_prime_b": -0.00274,
+        "a_prime_b_prime": -0.00404
+      },
+      "mB": {
+        "ab": 1.0,
+        "ab_prime": -0.00018,
+        "a_prime_b": 1.0,
+        "a_prime_b_prime": -0.00266
+      },
+      "E_ZZ": 1.0,
+      "E_XX": -0.00114,
+      "W": {
+        "estimate": 0.99886,
+        "se": 0.003162275605319688,
+        "ci95_normal": [
+          0.9926620537043838,
+          1.0050579462956162
+        ],
+        "theory": 1.0
+      },
+      "by_trial": {
+        "E_ZZ": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "E_XX": [
+          0.0008,
+          -0.0054,
+          0.0174,
+          -0.0048,
+          -0.0026,
+          -0.0066,
+          0.0026,
+          -0.0104,
+          0.0052,
+          -0.0076
+        ],
+        "W": [
+          1.0008,
+          0.9946,
+          1.0174,
+          0.9952,
+          0.9974,
+          0.9934,
+          1.0026,
+          0.9896,
+          1.0052,
+          0.9924
+        ]
+      },
+      "trial_sd": {
+        "E_ZZ": 0.0,
+        "E_XX": 0.008114760214161187,
+        "W": 0.008114760214161215
+      },
+      "d": {
+        "var_a__alice_a": 0.0,
+        "var_a__alice_a_prime": 0.0013000000000000004,
+        "var_b__bob_b": 0.0,
+        "var_b__bob_b_prime": 0.00248
+      },
+      "delta_hat": 0.0037800000000000004,
+      "gate": {
+        "passed": true,
+        "alpha_used": 0.01,
+        "alpha_eff": 0.0025,
+        "correction_method": "bonferroni",
+        "n_tests": 4,
+        "per_test_pvalues": {
+          "var_a__alice_a": 1.0,
+          "var_a__alice_a_prime": 0.7712880322469928,
+          "var_b__bob_b": 1.0,
+          "var_b__bob_b_prime": 0.5792056320632599
+        },
+        "per_test_method": {
+          "var_a__alice_a": "fisher_exact",
+          "var_a__alice_a_prime": "chi2_contingency",
+          "var_b__bob_b": "fisher_exact",
+          "var_b__bob_b_prime": "chi2_contingency"
+        },
+        "n_per_stratum": {
+          "ab": 100000,
+          "ab_prime": 100000,
+          "a_prime_b": 100000,
+          "a_prime_b_prime": 100000
+        }
+      },
+      "gate_detectable_difference": 0.017284638536050192
+    },
+    "prod_11": {
+      "trials": 10,
+      "shots_per_setting_total": 100000,
+      "E": {
+        "ab": {
+          "estimate": 1.0,
+          "ci95": [
+            0.999923173774834,
+            1.0
+          ],
+          "same_outcome_shots": 100000,
+          "n": 100000,
+          "theory": 1.0
+        },
+        "ab_prime": {
+          "estimate": -0.00964,
+          "ci95": [
+            -0.01583717300159626,
+            -0.0034420863935928914
+          ],
+          "same_outcome_shots": 49518,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b": {
+          "estimate": -0.0024,
+          "ci95": [
+            -0.008597721240056089,
+            0.0037979056229968666
+          ],
+          "same_outcome_shots": 49880,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b_prime": {
+          "estimate": 0.00062,
+          "ci95": [
+            -0.005577853905572749,
+            0.00681780627331352
+          ],
+          "same_outcome_shots": 50031,
+          "n": 100000,
+          "theory": 0.0
+        }
+      },
+      "mA": {
+        "ab": -1.0,
+        "ab_prime": -1.0,
+        "a_prime_b": 0.0024,
+        "a_prime_b_prime": -0.00428
+      },
+      "mB": {
+        "ab": -1.0,
+        "ab_prime": 0.00964,
+        "a_prime_b": -1.0,
+        "a_prime_b_prime": 0.00354
+      },
+      "E_ZZ": 1.0,
+      "E_XX": 0.00062,
+      "W": {
+        "estimate": 1.00062,
+        "se": 0.0031622770523785544,
+        "ci95_normal": [
+          0.9944220508682006,
+          1.0068179491317995
+        ],
+        "theory": 1.0
+      },
+      "by_trial": {
+        "E_ZZ": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "E_XX": [
+          -0.0094,
+          -0.0094,
+          0.0018,
+          0.0044,
+          -0.0024,
+          0.0132,
+          0.0062,
+          -0.0086,
+          0.0066,
+          0.0038
+        ],
+        "W": [
+          0.9906,
+          0.9906,
+          1.0018,
+          1.0044,
+          0.9976,
+          1.0132,
+          1.0062,
+          0.9914,
+          1.0066,
+          1.0038
+        ]
+      },
+      "trial_sd": {
+        "E_ZZ": 0.0,
+        "E_XX": 0.007787996461792269,
+        "W": 0.007787996461792275
+      },
+      "d": {
+        "var_a__alice_a": 0.0,
+        "var_a__alice_a_prime": 0.00668,
+        "var_b__bob_b": 0.0,
+        "var_b__bob_b_prime": 0.0060999999999999995
+      },
+      "delta_hat": 0.01278,
+      "gate": {
+        "passed": true,
+        "alpha_used": 0.01,
+        "alpha_eff": 0.0025,
+        "correction_method": "bonferroni",
+        "n_tests": 4,
+        "per_test_pvalues": {
+          "var_a__alice_a": 1.0,
+          "var_a__alice_a_prime": 0.13525559947921317,
+          "var_b__bob_b": 1.0,
+          "var_b__bob_b_prime": 0.17255778241297187
+        },
+        "per_test_method": {
+          "var_a__alice_a": "fisher_exact",
+          "var_a__alice_a_prime": "chi2_contingency",
+          "var_b__bob_b": "fisher_exact",
+          "var_b__bob_b_prime": "chi2_contingency"
+        },
+        "n_per_stratum": {
+          "ab": 100000,
+          "ab_prime": 100000,
+          "a_prime_b": 100000,
+          "a_prime_b_prime": 100000
+        }
+      },
+      "gate_detectable_difference": 0.017284638536050192
+    },
+    "prod_0plus": {
+      "trials": 10,
+      "shots_per_setting_total": 100000,
+      "E": {
+        "ab": {
+          "estimate": -0.0056,
+          "ci95": [
+            -0.011797518988166833,
+            0.0005979492150278709
+          ],
+          "same_outcome_shots": 49720,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "ab_prime": {
+          "estimate": 1.0,
+          "ci95": [
+            0.999923173774834,
+            1.0
+          ],
+          "same_outcome_shots": 100000,
+          "n": 100000,
+          "theory": 1.0
+        },
+        "a_prime_b": {
+          "estimate": -0.0009,
+          "ci95": [
+            -0.007097794198793417,
+            0.005297863342396347
+          ],
+          "same_outcome_shots": 49955,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b_prime": {
+          "estimate": 0.00578,
+          "ci95": [
+            -0.0004179497817105027,
+            0.011977505726128657
+          ],
+          "same_outcome_shots": 50289,
+          "n": 100000,
+          "theory": 0.0
+        }
+      },
+      "mA": {
+        "ab": 1.0,
+        "ab_prime": 1.0,
+        "a_prime_b": 0.0046,
+        "a_prime_b_prime": 0.00578
+      },
+      "mB": {
+        "ab": -0.0056,
+        "ab_prime": 1.0,
+        "a_prime_b": 0.0041,
+        "a_prime_b_prime": 1.0
+      },
+      "E_ZZ": -0.0056,
+      "E_XX": 0.00578,
+      "W": {
+        "estimate": 0.00018000000000000047,
+        "se": 0.004472063541140711,
+        "ci95_normal": [
+          -0.008585083477210449,
+          0.008945083477210451
+        ],
+        "theory": 0.0
+      },
+      "by_trial": {
+        "E_ZZ": [
+          -0.0028,
+          0.0028,
+          0.0008,
+          -0.0112,
+          -0.0182,
+          -0.0092,
+          0.0014,
+          -0.008,
+          -0.002,
+          -0.0096
+        ],
+        "E_XX": [
+          -0.0038,
+          0.0098,
+          -0.0124,
+          0.026,
+          0.0328,
+          0.0056,
+          -0.008,
+          0.0042,
+          0.0036,
+          0.0
+        ],
+        "W": [
+          -0.0066,
+          0.0126,
+          -0.0116,
+          0.014799999999999999,
+          0.014600000000000002,
+          -0.0036,
+          -0.0066,
+          -0.0038000000000000004,
+          0.0015999999999999999,
+          -0.0096
+        ]
+      },
+      "trial_sd": {
+        "E_ZZ": 0.006717803873952327,
+        "E_XX": 0.014173355283771024,
+        "W": 0.010189515308503257
+      },
+      "d": {
+        "var_a__alice_a": 0.0,
+        "var_a__alice_a_prime": -0.0011800000000000005,
+        "var_b__bob_b": -0.0097,
+        "var_b__bob_b_prime": 0.0
+      },
+      "delta_hat": 0.01088,
+      "gate": {
+        "passed": true,
+        "alpha_used": 0.01,
+        "alpha_eff": 0.0025,
+        "correction_method": "bonferroni",
+        "n_tests": 4,
+        "per_test_pvalues": {
+          "var_a__alice_a": 1.0,
+          "var_a__alice_a_prime": 0.791888126438738,
+          "var_b__bob_b": 0.03008370518595002,
+          "var_b__bob_b_prime": 1.0
+        },
+        "per_test_method": {
+          "var_a__alice_a": "fisher_exact",
+          "var_a__alice_a_prime": "chi2_contingency",
+          "var_b__bob_b": "chi2_contingency",
+          "var_b__bob_b_prime": "fisher_exact"
+        },
+        "n_per_stratum": {
+          "ab": 100000,
+          "ab_prime": 100000,
+          "a_prime_b": 100000,
+          "a_prime_b_prime": 100000
+        }
+      },
+      "gate_detectable_difference": 0.017284638536050192
+    },
+    "mix_00_11": {
+      "trials": 10,
+      "shots_per_setting_total": 200000,
+      "E": {
+        "ab": {
+          "estimate": 1.0,
+          "ci95": [
+            0.9999615861496196,
+            1.0
+          ],
+          "same_outcome_shots": 200000,
+          "n": 200000,
+          "theory": 1.0
+        },
+        "ab_prime": {
+          "estimate": -0.00491,
+          "ci95": [
+            -0.00929242348139192,
+            -0.0005273879066026721
+          ],
+          "same_outcome_shots": 99509,
+          "n": 200000,
+          "theory": 0.0
+        },
+        "a_prime_b": {
+          "estimate": -0.00257,
+          "ci95": [
+            -0.00695250677965964,
+            0.001812605503255238
+          ],
+          "same_outcome_shots": 99743,
+          "n": 200000,
+          "theory": 0.0
+        },
+        "a_prime_b_prime": {
+          "estimate": -0.00026,
+          "ci95": [
+            -0.004642565472495086,
+            0.004122575460096201
+          ],
+          "same_outcome_shots": 99974,
+          "n": 200000,
+          "theory": 0.0
+        }
+      },
+      "mA": {
+        "ab": 0.0,
+        "ab_prime": 0.0,
+        "a_prime_b": -0.00017,
+        "a_prime_b_prime": -0.00416
+      },
+      "mB": {
+        "ab": 0.0,
+        "ab_prime": 0.00473,
+        "a_prime_b": 0.0,
+        "a_prime_b_prime": 0.00044
+      },
+      "E_ZZ": 1.0,
+      "E_XX": -0.00026,
+      "W": {
+        "estimate": 0.99974,
+        "se": 0.0022360679019206905,
+        "ci95_normal": [
+          0.9953573874452494,
+          1.0041226125547507
+        ],
+        "theory": 1.0
+      },
+      "by_trial": {
+        "E_ZZ": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "E_XX": [
+          -0.0043,
+          -0.0074,
+          0.0096,
+          -0.0002,
+          -0.0025,
+          0.0033,
+          0.0044,
+          -0.0095,
+          0.0059,
+          -0.0019
+        ],
+        "W": [
+          0.9957,
+          0.9926,
+          1.0096,
+          0.9998,
+          0.9975,
+          1.0033,
+          1.0044,
+          0.9905,
+          1.0059,
+          0.9981
+        ]
+      },
+      "trial_sd": {
+        "E_ZZ": 0.0,
+        "E_XX": 0.006054786903305883,
+        "W": 0.00605478690330588
+      },
+      "d": {
+        "var_a__alice_a": 0.0,
+        "var_a__alice_a_prime": 0.00399,
+        "var_b__bob_b": 0.0,
+        "var_b__bob_b_prime": 0.0042899999999999995
+      },
+      "delta_hat": 0.00828,
+      "gate": {
+        "passed": true,
+        "alpha_used": 0.01,
+        "alpha_eff": 0.0025,
+        "correction_method": "bonferroni",
+        "n_tests": 4,
+        "per_test_pvalues": {
+          "var_a__alice_a": 1.0,
+          "var_a__alice_a_prime": 0.2070381314332474,
+          "var_b__bob_b": 1.0,
+          "var_b__bob_b_prime": 0.1749014593954753
+        },
+        "per_test_method": {
+          "var_a__alice_a": "chi2_contingency",
+          "var_a__alice_a_prime": "chi2_contingency",
+          "var_b__bob_b": "chi2_contingency",
+          "var_b__bob_b_prime": "chi2_contingency"
+        },
+        "n_per_stratum": {
+          "ab": 200000,
+          "ab_prime": 200000,
+          "a_prime_b": 200000,
+          "a_prime_b_prime": 200000
+        }
+      },
+      "gate_detectable_difference": 0.01222208511919941
+    },
+    "pos_control": {
+      "trials": 10,
+      "shots_per_setting_total": 100000,
+      "E": {
+        "ab": {
+          "estimate": 1.0,
+          "ci95": [
+            0.999923173774834,
+            1.0
+          ],
+          "same_outcome_shots": 100000,
+          "n": 100000,
+          "theory": 1.0
+        },
+        "ab_prime": {
+          "estimate": -2e-05,
+          "ci95": [
+            -0.006217830511118794,
+            0.006177832047643328
+          ],
+          "same_outcome_shots": 49999,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b": {
+          "estimate": -0.00352,
+          "ci95": [
+            -0.009717657671015845,
+            0.0026779280993287635
+          ],
+          "same_outcome_shots": 49824,
+          "n": 100000,
+          "theory": 0.0
+        },
+        "a_prime_b_prime": {
+          "estimate": -0.00286,
+          "ci95": [
+            -0.009057696072150012,
+            0.0033379157951543004
+          ],
+          "same_outcome_shots": 49857,
+          "n": 100000,
+          "theory": 0.0
+        }
+      },
+      "mA": {
+        "ab": 1.0,
+        "ab_prime": 0.97952,
+        "a_prime_b": -0.00352,
+        "a_prime_b_prime": 0.19844
+      },
+      "mB": {
+        "ab": 1.0,
+        "ab_prime": -0.00094,
+        "a_prime_b": 1.0,
+        "a_prime_b_prime": -0.00586
+      },
+      "E_ZZ": 1.0,
+      "E_XX": -0.00286,
+      "W": {
+        "estimate": 0.99714,
+        "se": 0.0031622647270587575,
+        "ci95_normal": [
+          0.9909420750253835,
+          1.0033379249746166
+        ],
+        "theory": 1.0
+      },
+      "by_trial": {
+        "E_ZZ": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "E_XX": [
+          -0.001,
+          -0.0022,
+          -0.011,
+          0.0096,
+          0.006,
+          0.0102,
+          -0.006,
+          -0.0186,
+          -0.018,
+          0.0024
+        ],
+        "W": [
+          0.999,
+          0.9978,
+          0.989,
+          1.0096,
+          1.006,
+          1.0102,
+          0.994,
+          0.9814,
+          0.982,
+          1.0024
+        ]
+      },
+      "trial_sd": {
+        "E_ZZ": 0.0,
+        "E_XX": 0.01048259933837447,
+        "W": 0.01048259933837447
+      },
+      "d": {
+        "var_a__alice_a": 0.020480000000000054,
+        "var_a__alice_a_prime": -0.20196,
+        "var_b__bob_b": 0.0,
+        "var_b__bob_b_prime": 0.00492
+      },
+      "delta_hat": 0.22736000000000006,
+      "gate": {
+        "passed": false,
+        "alpha_used": 0.01,
+        "alpha_eff": 0.0025,
+        "correction_method": "bonferroni",
+        "n_tests": 4,
+        "per_test_pvalues": {
+          "var_a__alice_a": 7.800884504850316e-226,
+          "var_a__alice_a_prime": 0.0,
+          "var_b__bob_b": 1.0,
+          "var_b__bob_b_prime": 0.27126598582718797
+        },
+        "per_test_method": {
+          "var_a__alice_a": "chi2_contingency",
+          "var_a__alice_a_prime": "chi2_contingency",
+          "var_b__bob_b": "fisher_exact",
+          "var_b__bob_b_prime": "chi2_contingency"
+        },
+        "n_per_stratum": {
+          "ab": 100000,
+          "ab_prime": 100000,
+          "a_prime_b": 100000,
+          "a_prime_b_prime": 100000
+        }
+      },
+      "gate_detectable_difference": 0.017284638536050192
+    }
+  },
+  "gate_failures_non_control": [],
+  "pipeline_check": {
+    "z": 5.0,
+    "problems": [],
+    "ok": true
+  }
+}

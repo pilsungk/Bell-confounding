@@ -1,0 +1,783 @@
+{
+  "schema": "chsh_ibm_run_manifest_v2",
+  "status": "COMPLETED",
+  "created": {
+    "utc": "2026-12-08T04:37:58+00:00",
+    "kst": "2026-12-08T13:37:58+09:00"
+  },
+  "run_uid": "68025d2ad109",
+  "mode": "ibm",
+  "role": "pilot",
+  "kind": null,
+  "session_index": 9,
+  "plan": {
+    "rounds": 3,
+    "shots": 1000,
+    "pos_control": true
+  },
+  "deviation_from_plan": {},
+  "reference": {
+    "runs": [],
+    "checks": [
+      "pair [151, 152]: rank 0 of the greedy disjoint list"
+    ]
+  },
+  "rerun_of": null,
+  "seed": 20261128,
+  "angles": {
+    "a": 0.0,
+    "a_prime": 0.7853981633974483,
+    "b": 0.39269908169872414,
+    "b_prime": -0.39269908169872414
+  },
+  "settings": [
+    "ab",
+    "ab_prime",
+    "a_prime_b",
+    "a_prime_b_prime"
+  ],
+  "s_definition": "E(ab) + E(ab_prime) + E(a_prime_b) - E(a_prime_b_prime)",
+  "pos_control_theta": 0.2,
+  "qubit_roles": {
+    "A": "logical qubit 0, register ca",
+    "B": "logical qubit 1, register cb"
+  },
+  "circuits": {
+    "labels": [
+      "phi_plus__ab",
+      "phi_plus__ab_prime",
+      "phi_plus__a_prime_b",
+      "phi_plus__a_prime_b_prime",
+      "prod_00__ab",
+      "prod_00__ab_prime",
+      "prod_00__a_prime_b",
+      "prod_00__a_prime_b_prime",
+      "prod_11__ab",
+      "prod_11__ab_prime",
+      "prod_11__a_prime_b",
+      "prod_11__a_prime_b_prime",
+      "prod_0plus__ab",
+      "prod_0plus__ab_prime",
+      "prod_0plus__a_prime_b",
+      "prod_0plus__a_prime_b_prime",
+      "pos_control__ab",
+      "pos_control__ab_prime",
+      "pos_control__a_prime_b",
+      "pos_control__a_prime_b_prime",
+      "cal_00",
+      "cal_01",
+      "cal_10",
+      "cal_11"
+    ],
+    "logical_qpy": "circuits_logical.qpy",
+    "logical_qpy_sha256": "ada2ac156477c15a561f5298fde06b1ee9981ac3a3da9fe47f4b5aa236a8e8f1",
+    "isa_qpy": "circuits_isa.qpy",
+    "isa_qpy_sha256": "9851424d175a75578522bb310b699017788f1529efdcdeb91d3fccb79ebc6e2a",
+    "isa_report": [
+      {
+        "label": "phi_plus__ab",
+        "ops": {
+          "rz": 8,
+          "sx": 5,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__ab_prime",
+        "ops": {
+          "rz": 8,
+          "sx": 5,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__a_prime_b",
+        "ops": {
+          "rz": 10,
+          "sx": 6,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "phi_plus__a_prime_b_prime",
+        "ops": {
+          "rz": 10,
+          "sx": 6,
+          "measure": 2,
+          "cz": 1,
+          "barrier": 1
+        },
+        "depth": 12
+      },
+      {
+        "label": "prod_00__ab",
+        "ops": {
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__ab_prime",
+        "ops": {
+          "rz": 2,
+          "sx": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_00__a_prime_b_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "prod_11__ab",
+        "ops": {
+          "x": 2,
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__ab_prime",
+        "ops": {
+          "x": 2,
+          "rz": 2,
+          "sx": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_11__a_prime_b_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 6
+      },
+      {
+        "label": "prod_0plus__ab",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__ab_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__a_prime_b",
+        "ops": {
+          "rz": 6,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "prod_0plus__a_prime_b_prime",
+        "ops": {
+          "rz": 6,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 8
+      },
+      {
+        "label": "pos_control__ab",
+        "ops": {
+          "sx": 2,
+          "rz": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "pos_control__ab_prime",
+        "ops": {
+          "rz": 4,
+          "sx": 4,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 9
+      },
+      {
+        "label": "pos_control__a_prime_b",
+        "ops": {
+          "rz": 4,
+          "sx": 3,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 5
+      },
+      {
+        "label": "pos_control__a_prime_b_prime",
+        "ops": {
+          "rz": 6,
+          "sx": 5,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 9
+      },
+      {
+        "label": "cal_00",
+        "ops": {
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 1
+      },
+      {
+        "label": "cal_01",
+        "ops": {
+          "measure": 2,
+          "x": 1,
+          "barrier": 1
+        },
+        "depth": 2
+      },
+      {
+        "label": "cal_10",
+        "ops": {
+          "measure": 2,
+          "x": 1,
+          "barrier": 1
+        },
+        "depth": 2
+      },
+      {
+        "label": "cal_11",
+        "ops": {
+          "x": 2,
+          "measure": 2,
+          "barrier": 1
+        },
+        "depth": 2
+      }
+    ]
+  },
+  "estimate": {
+    "formula": "2 + 0.00035 * circuits * shots seconds per job",
+    "executions_per_round": 24000,
+    "seconds_per_round": 10.4,
+    "seconds_total": 31.200000000000003
+  },
+  "versions": {
+    "python": "3.12.3",
+    "qiskit": "2.6.1",
+    "qiskit-ibm-runtime": "0.52.1",
+    "qiskit-aer": "0.18.2",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "scripts": {
+    "files": {
+      "chsh_ibm_run.py": "a0ac6090393fb724b30dbfc842df1caca3f265a214bb5bce6352f1e0bbdd76c7",
+      "chsh_ibm_analyze.py": "e17e3a8fc0070e4bce7d2423424843bed7d4f00bb51761cea9a14a26f9fc32aa",
+      "selectivity_gate.py": "eabab37e64412d2f4c000cc9a11e877187d537fa96b6b7c38f65bb6badb02516"
+    },
+    "git_commit": "caa1815941ef511b1c17e345e994433c6181e28d",
+    "git_dirty_scripts": false,
+    "digest": "4dcde6702343ef54f5ef6db234956a96d2b3d5f7673bf1a4977043f7ce3e20ea"
+  },
+  "plan_record": {
+    "records": [
+      {
+        "file": "2026-11-28_1548_bell_confounding_ibm_run_plan.md",
+        "sha256": "5b17df5c698978cdbb6bd363af53f3dedb57acf423e4967005073d9edee4a00b",
+        "verified": true
+      },
+      {
+        "file": "2026-11-29_2328_bell_confounding_ibm_run_plan_addendum_A1.md",
+        "sha256": "e0eda42517b3f6d96bb08797764c402d483e84732d523fc0a4fa46ecaa6267ee",
+        "verified": true
+      },
+      {
+        "file": "2026-12-06_2022_bell_confounding_ibm_run_plan_addendum_A2.md",
+        "sha256": "cf5a28d01a0b89f5c87d5008fb4d341a981fb889e45b1c5899736a2cb6278f11",
+        "verified": true
+      }
+    ],
+    "digest": "ca70c270450534a8c536669a667b5780c316a4cadc8ae99896ace02702b832c0"
+  },
+  "args": {
+    "backend": "ibm_boston",
+    "rounds": null,
+    "shots": null,
+    "pair": null,
+    "pair_rank": 0,
+    "seed": 20261128,
+    "max_pending": 3,
+    "allow_unfrozen": false
+  },
+  "private_file": "manifest_private.json",
+  "rounds": [
+    {
+      "round": 0,
+      "order": [
+        10,
+        13,
+        7,
+        17,
+        19,
+        20,
+        12,
+        18,
+        2,
+        23,
+        0,
+        9,
+        3,
+        8,
+        15,
+        16,
+        4,
+        21,
+        5,
+        11,
+        14,
+        6,
+        22,
+        1
+      ],
+      "job_tags": [
+        "chsh-exp2",
+        "pilot",
+        "s9",
+        "r000",
+        "run-68025d2ad109",
+        "code-4dcde6702343",
+        "plan-ca70c2704505",
+        "git-caa1815941"
+      ],
+      "status": "DONE",
+      "submitting": {
+        "utc": "2026-12-08T04:37:59+00:00",
+        "kst": "2026-12-08T13:37:59+09:00"
+      },
+      "job_id": "dcboj9so36ts73d62tq0",
+      "adopted_after_submit_error": false,
+      "submitted": {
+        "utc": "2026-12-08T04:38:00+00:00",
+        "kst": "2026-12-08T13:38:00+09:00"
+      },
+      "lookup_selfcheck": {
+        "jobs_found": 1,
+        "seconds": 0.27,
+        "error": null
+      },
+      "collected": {
+        "utc": "2026-12-08T04:38:03+00:00",
+        "kst": "2026-12-08T13:38:03+09:00"
+      },
+      "file": "round_000.npz",
+      "sha256": "f3fb8e82c8c66a6b70b4cf5bdd717f0302c07fe9a2db4be040c9a53d44858972",
+      "metrics": {
+        "caller": "qiskit",
+        "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.1*,qiskit_aer-0.18.2",
+        "timestamps": {
+          "created": "2026-12-08T04:38:00.042774Z",
+          "finished": "2026-12-08T04:52:31.142568Z",
+          "running": "2026-12-08T04:52:16.23645Z"
+        },
+        "usage": {
+          "qpu_charge_time_seconds": 9,
+          "value": 0.133634,
+          "unit": "resource_units",
+          "status": "pending",
+          "details": [
+            {
+              "value": 0.133634,
+              "unit": "resource_units",
+              "metric": {
+                "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+                "value": 9
+              }
+            }
+          ]
+        },
+        "circuits_execution_time_ns": 6269866752
+      },
+      "calibration_at_job": {
+        "last_update": "2026-12-08 12:07:41+09:00",
+        "error_2q": 0.0007847787418658325,
+        "readout_a": 0.001220703125,
+        "readout_b": 0.0020751953125
+      },
+      "usage_seconds": 9.0,
+      "usage_final": true
+    },
+    {
+      "round": 1,
+      "order": [
+        14,
+        9,
+        18,
+        13,
+        20,
+        23,
+        3,
+        21,
+        7,
+        22,
+        4,
+        19,
+        8,
+        11,
+        1,
+        12,
+        6,
+        16,
+        0,
+        2,
+        10,
+        5,
+        15,
+        17
+      ],
+      "job_tags": [
+        "chsh-exp2",
+        "pilot",
+        "s9",
+        "r001",
+        "run-68025d2ad109",
+        "code-4dcde6702343",
+        "plan-ca70c2704505",
+        "git-caa1815941"
+      ],
+      "status": "DONE",
+      "submitting": {
+        "utc": "2026-12-08T04:38:00+00:00",
+        "kst": "2026-12-08T13:38:00+09:00"
+      },
+      "job_id": "dcboja86hquc73a9fq0g",
+      "adopted_after_submit_error": false,
+      "submitted": {
+        "utc": "2026-12-08T04:38:01+00:00",
+        "kst": "2026-12-08T13:38:01+09:00"
+      },
+      "lookup_selfcheck": {
+        "jobs_found": 1,
+        "seconds": 0.29,
+        "error": null
+      },
+      "collected": {
+        "utc": "2026-12-08T04:52:33+00:00",
+        "kst": "2026-12-08T13:52:33+09:00"
+      },
+      "file": "round_001.npz",
+      "sha256": "ec996263a32baf52ce0dec94addb9e077a5dbfe85f1955467f262b102931649b",
+      "metrics": {
+        "caller": "qiskit",
+        "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.1*,qiskit_aer-0.18.2",
+        "timestamps": {
+          "created": "2026-12-08T04:38:01.263671Z",
+          "finished": "2026-12-08T04:52:37.743126Z",
+          "running": "2026-12-08T04:52:16.809514Z"
+        },
+        "usage": {
+          "qpu_charge_time_seconds": 9,
+          "value": 0.133634,
+          "unit": "resource_units",
+          "status": "pending",
+          "details": [
+            {
+              "value": 0.133634,
+              "unit": "resource_units",
+              "metric": {
+                "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+                "value": 9
+              }
+            }
+          ]
+        },
+        "circuits_execution_time_ns": 6269866752
+      },
+      "calibration_at_job": {
+        "last_update": "2026-12-08 12:07:41+09:00",
+        "error_2q": 0.0007847787418658325,
+        "readout_a": 0.001220703125,
+        "readout_b": 0.0020751953125
+      },
+      "usage_seconds": 9.0,
+      "usage_final": true
+    },
+    {
+      "round": 2,
+      "order": [
+        16,
+        12,
+        20,
+        7,
+        1,
+        10,
+        8,
+        14,
+        6,
+        15,
+        18,
+        2,
+        22,
+        5,
+        3,
+        9,
+        17,
+        21,
+        0,
+        23,
+        19,
+        4,
+        11,
+        13
+      ],
+      "job_tags": [
+        "chsh-exp2",
+        "pilot",
+        "s9",
+        "r002",
+        "run-68025d2ad109",
+        "code-4dcde6702343",
+        "plan-ca70c2704505",
+        "git-caa1815941"
+      ],
+      "status": "DONE",
+      "submitting": {
+        "utc": "2026-12-08T04:38:01+00:00",
+        "kst": "2026-12-08T13:38:01+09:00"
+      },
+      "job_id": "dcbojai47qes73bn2tq0",
+      "adopted_after_submit_error": false,
+      "submitted": {
+        "utc": "2026-12-08T04:38:02+00:00",
+        "kst": "2026-12-08T13:38:02+09:00"
+      },
+      "lookup_selfcheck": {
+        "jobs_found": 1,
+        "seconds": 0.27,
+        "error": null
+      },
+      "collected": {
+        "utc": "2026-12-08T04:52:40+00:00",
+        "kst": "2026-12-08T13:52:40+09:00"
+      },
+      "file": "round_002.npz",
+      "sha256": "3052ae0edb8772a7e580415c5b54948d566e0a366199b94158c9f8d6915d99b0",
+      "metrics": {
+        "caller": "qiskit",
+        "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.1*,qiskit_aer-0.18.2",
+        "timestamps": {
+          "created": "2026-12-08T04:38:02.62038Z",
+          "finished": "2026-12-08T04:52:44.956066Z",
+          "running": "2026-12-08T04:52:17.435819Z"
+        },
+        "usage": {
+          "qpu_charge_time_seconds": 9,
+          "value": 0.133634,
+          "unit": "resource_units",
+          "status": "complete",
+          "details": [
+            {
+              "value": 0.133634,
+              "unit": "resource_units",
+              "metric": {
+                "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+                "value": 9
+              }
+            }
+          ]
+        },
+        "circuits_execution_time_ns": 6269866752
+      },
+      "calibration_at_job": {
+        "last_update": "2026-12-08 12:07:41+09:00",
+        "error_2q": 0.0007847787418658325,
+        "readout_a": 0.001220703125,
+        "readout_b": 0.0020751953125
+      },
+      "usage_seconds": 9.0,
+      "usage_final": true
+    }
+  ],
+  "backend": {
+    "name": "ibm_boston",
+    "version": "1.0.4",
+    "num_qubits": 156,
+    "default_rep_delay": 0.00025,
+    "calibration_last_update": "2026-12-08 12:07:41+09:00",
+    "calibration_snapshot": "calibration_snapshot.json",
+    "calibration_snapshot_sha256": "cf36595f47010e33d0417f3a0275205c561da3f92f19565d6413ca72547d4fe1"
+  },
+  "pair": {
+    "physical_qubits": [
+      151,
+      152
+    ],
+    "A": 151,
+    "B": 152,
+    "two_qubit_gate": "cz",
+    "selected_by": "rank 0 of the greedy disjoint list",
+    "selection_file": "pair_selection.json",
+    "selection_file_sha256": "c3dcad17d1cab924de80b4b4967aae5ba23954d4b949c0e70016c13334281c67"
+  },
+  "transpile": {
+    "optimization_level": 1,
+    "seed_transpiler": 20261128,
+    "initial_layout": [
+      151,
+      152
+    ]
+  },
+  "started": {
+    "utc": "2026-12-08T04:37:58+00:00",
+    "kst": "2026-12-08T13:37:58+09:00"
+  },
+  "sampler_options": {
+    "default_shots": 1000,
+    "dynamical_decoupling": {
+      "enable": false,
+      "sequence_type": "XX",
+      "extra_slack_distribution": "middle",
+      "scheduling_method": "alap",
+      "skip_reset_qubits": false
+    },
+    "execution": {
+      "init_qubits": true,
+      "rep_delay": null,
+      "scheduler_timing": false,
+      "stretch_values": false,
+      "meas_type": "classified"
+    },
+    "twirling": {
+      "enable_gates": false,
+      "enable_measure": false,
+      "group": "pauli",
+      "num_randomizations": "auto",
+      "shots_per_randomization": "auto",
+      "strategy": "active-accum"
+    },
+    "max_execution_time": null,
+    "simulator": {
+      "angle_decimals": 5,
+      "layer_noise_model": null,
+      "seed_simulator": null,
+      "warn_absent": true
+    },
+    "experimental": {},
+    "environment": {
+      "log_level": "WARNING",
+      "job_tags": [],
+      "private": false,
+      "max_execution_time": null,
+      "image": null
+    }
+  },
+  "session": {
+    "session_id": "0d69c3ce-e721-4a23-9310-dd6b2de3d98e",
+    "reconciliation": {
+      "performed": {
+        "utc": "2026-12-08T04:52:47+00:00",
+        "kst": "2026-12-08T13:52:47+09:00"
+      },
+      "ok": true,
+      "server_job_count": 3,
+      "unlisted_job_ids": [],
+      "missing_job_ids": []
+    },
+    "usage_seconds": 31
+  },
+  "round_counts": {
+    "DONE": 3
+  },
+  "validity": {
+    "planned_rounds": 3,
+    "stored_rounds": 3,
+    "fraction": 1.0,
+    "threshold": "4/5",
+    "rule_applies": false,
+    "valid": null
+  },
+  "finished": {
+    "utc": "2026-12-08T04:52:49+00:00",
+    "kst": "2026-12-08T13:52:49+09:00"
+  },
+  "usage": {
+    "jobs_all_final": true,
+    "jobs_total_seconds": 27.0,
+    "estimate_seconds_for_stored_rounds": 31.200000000000003,
+    "ratio": 0.8653846153846153,
+    "session_seconds": 31,
+    "note": "billing follows the session usage, not the sum over jobs"
+  },
+  "pilot_rule": {
+    "ratio": 0.8653846153846153,
+    "threshold": 1.2,
+    "reduce": false,
+    "shots": {
+      "primary": 2000,
+      "replication": 1000
+    }
+  }
+}
